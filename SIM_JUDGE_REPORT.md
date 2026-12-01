@@ -15,6 +15,7 @@ Panel gagal total pada KEDUA provider, sebelum satu duel pun selesai:
 3. Gemini (percobaan 3, ~22:50 WIB): read timeout pada panggilan pertama.
 4. DeepSeek duel tunggal E-vs-J (~22:52 WIB): tidak ada respons dalam 100 dtk (timeout).
 5. Gemini (percobaan 4, panel penuh, ~23:00 WIB): HTTP 429 lagi (no retry left).
+6. Gemini (percobaan 5, panel penuh, ~22:40 WIB): HTTP 503 (no retry left).
 
 Tidak ada satu pun panggilan duel yang mengembalikan verdict, sehingga panel win rate tidak dapat dihitung dan tidak ada file laporan panel yang dihasilkan skrip — laporan ini ditulis manual sebagai catatan gerbang.
 
